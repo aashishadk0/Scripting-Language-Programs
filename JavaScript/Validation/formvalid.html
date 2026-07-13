@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Validate form</title>
+    <style>
+      form {
+        width: 400px;
+        background: rgb(238, 255, 240);
+        padding: 15px;
+        border-radius: 12px;
+        border: 1px solid blue;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      .eachfield {
+        display: flex;
+        flex-direction: column;
+      }
+      .firstline {
+        display: flex;
+        justify-content: space-between;
+      }
+      button {
+        background-color: blue;
+        color: white;
+        border-radius: 8px;
+        border: none;
+        width: 70px;
+        padding: 8px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <div class="eachfield">
+        <div class="firstline">
+          <label for="name">Name</label>
+          <span id="err" style="color: red"></span>
+        </div>
+        <input oninput="validate()" type="text" name="name" id="name" />
+      </div>
+      <button onclick="validate()">Submit</button>
+    </form>
+    <script>
+      function validate() {
+        name = document.getElementById("name").value.length;
+        err = document.getElementById("err");
+        if (name < 5) {
+          err.style.display = "inline";
+          err.innerHTML = "at least 5 characters needed";
+        } else {
+          err.style.display = "none";
+        }
+      }
+    </script>
+  </body>
+</html>

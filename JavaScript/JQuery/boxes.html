@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+      #btn {
+        margin-top: 5px;
+      }
+      .container {
+        display: flex;
+        gap: 10px;
+      }
+      .box {
+        height: 50px;
+        width: 50px;
+      }
+      #b1 {
+        background-color: red;
+      }
+      #b2 {
+        background-color: lime;
+      }
+      #b3 {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div id="b1" class="box"></div>
+      <div id="b2" class="box"></div>
+      <div id="b3" class="box"></div>
+    </div>
+    <button id="btn">Show/Hide</button>
+
+    <script>
+      $(document).ready(function () {
+        $("#btn").click(function () {
+          $("#b1").toggle(1000);
+          $("#b2").toggle(1500);
+          $("#b3").toggle(2000);
+        });
+      });
+    </script>
+  </body>
+</html>

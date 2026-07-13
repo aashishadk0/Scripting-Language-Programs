@@ -1,0 +1,24 @@
+<!-- // wap to take 2 numbers from user and swap them -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwapNumbers</title>
+  </head>
+  <body>
+    <script>
+      let a, b, c;
+      a = parseInt(prompt("Enter value of a: "));
+      b = parseInt(prompt("Enter value of b; "));
+
+      document.write("Before swapping:<br> a = " + a + "<br>b = " + b + "<br>");
+      document.write("After swapping: <br>");
+      c = a;
+      a = b;
+      b = c;
+
+      document.write(`a = ${a}<br> b = ${b}`);
+    </script>
+  </body>
+</html>

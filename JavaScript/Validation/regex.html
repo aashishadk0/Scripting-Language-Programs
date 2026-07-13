@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regular Expression</title>
+  </head>
+  <body style="font-size: 60px">
+    <script>
+      let text = "Hello Aashish";
+      //   let pattern = /Aashish/;
+      let phone = "9846193915";
+      //   let pattern = /^98\d{8}$/;
+      //   document.write(pattern.test(text));
+      let para = "Hello i am not dog.";
+      let pattern = /dog/i;
+
+      //   document.write(pattern.test(phone));
+      dog = pattern.test(para);
+      if (dog) {
+        document.write("Dog is in the paragraph.");
+      } else {
+        document.write("Dog is not in the paragraph.");
+      }
+    </script>
+  </body>
+</html>

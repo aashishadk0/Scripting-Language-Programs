@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  </head>
+  <body>
+    <p id="demo">Placeholder</p>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+      function changeText() {
+        $("#demo").text("Hello");
+      }
+
+      $("#demo").css({
+        color: "red",
+        "font-size": "30px",
+        "text-align": "center",
+      });
+    </script>
+  </body>
+</html>

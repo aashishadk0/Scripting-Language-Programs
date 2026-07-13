@@ -1,0 +1,4 @@
+1. write html and php to get a number from the user and check whether the number is palindrome or not.
+2. WAP to get first name, last name, and phone numeber of a person and display in h1.
+3. WAP to get the username and password from user and submit it. If username is 'admin' and password is 'admin@123',then display login successfull, otherwise display invalid login credentials.(incorrect username and password message must be in red color)
+4. WAP to get name of a student and marks of any six subjects and display the marksheet. 

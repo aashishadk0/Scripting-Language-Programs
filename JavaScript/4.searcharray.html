@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 4. search an element : create an array and check whether the given value exists or not.
+      let array = [23, 55, 24, 94, 37, 3, 4];
+      let choice = parseInt(prompt("Enter number to search: "));
+      let isPresent = array.includes(choice);
+      document.write(array);
+      if (isPresent) {
+        document.write("<br> " + choice + " is in the array");
+      } else {
+        document.write("<br> " + choice + " is not in the array");
+      }
+    </script>
+  </body>
+</html>

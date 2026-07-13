@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Oxygen,
+          Ubuntu,
+          Cantarell,
+          "Open Sans",
+          "Helvetica Neue",
+          sans-serif;
+        font-size: 16px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      form {
+        width: 300px;
+        height: auto;
+        background-color: rgb(197, 248, 255);
+        padding: 17px;
+        border-radius: 8px;
+        border: 1px solid blue;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+      }
+      .eachfield {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      .firstline {
+        display: flex;
+        justify-content: space-between;
+        align-items: last baseline;
+      }
+      .err {
+        color: red;
+        display: none;
+        font-size: 12px;
+      }
+      input {
+        background-color: rgb(228, 253, 255);
+        border: 1px solid blue;
+        border-radius: 4px;
+        padding: 4px 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <div class="eachfield">
+        <div class="firstline">
+          <label>First Name</label>
+          <span id="fnerr" class="err"></span>
+        </div>
+        <input type="text" oninput="firstnameValidate()" id="firstname" />
+      </div>
+
+      <div class="eachfield">
+        <div class="firstline">
+          <label>Last Name</label>
+          <span id="lnerr" class="err"></span>
+        </div>
+        <input type="text" oninput="lastnameValidate()" id="lastname" />
+      </div>
+
+      <div class="eachfield">
+        <div class="firstline">
+          <label>Phone</label>
+          <span id="pherr" class="err"></span>
+        </div>
+        <input type="text" oninput="phoneValidate()" id="phone" />
+      </div>
+
+      <div class="eachfield">
+        <div class="firstline">
+          <label>Password</label>
+          <span id="pwerr" class="err"></span>
+        </div>
+        <input type="password" oninput="passwordValidate()" id="pwd" />
+      </div>
+
+      <div class="eachfield">
+        <div class="firstline">
+          <label>Re-Password</label>
+          <span id="rpwerr" class="err"></span>
+        </div>
+        <input type="password" oninput="repasswordValidate()" id="repwd" />
+      </div>
+      <button
+        type="submit"
+        style="
+          background-color: blue;
+          color: white;
+          border-radius: 5px;
+          margin: 8px 0 -5px 0;
+          padding: 4px 10px;
+          cursor: pointer;
+        "
+        onclick="validate()"
+      >
+        Sign Up
+      </button>
+    </form>
+    <script>
+      fnerr = document.getElementById("fnerr");
+      lnerr = document.getElementById("lnerr");
+      pherr = document.getElementById("pherr");
+      pwerr = document.getElementById("pwerr");
+      rpwerr = document.getElementById("rpwerr");
+
+      nameerr_msg = "Minimum 3 characters required!";
+      phoneerr_msg = "Must be 10 digits!";
+      pwderr_msg = "Minimum 8 characters required!";
+      repwderr_msg = "Must be same as Password!";
+
+      function firstnameValidate() {
+        fn = document.getElementById("firstname").value;
+
+        if (fn.length < 3) {
+          fnerr.style.display = "inline";
+          fnerr.innerHTML = nameerr_msg;
+        } else {
+          fnerr.style.display = "none";
+        }
+      }
+      function lastnameValidate() {
+        ln = document.getElementById("lastname").value;
+
+        if (ln.length < 3) {
+          lnerr.style.display = "inline";
+          lnerr.innerHTML = nameerr_msg;
+        } else {
+          lnerr.style.display = "none";
+        }
+      }
+      function phoneValidate() {
+        ph = document.getElementById("phone").value;
+
+        pattern = /^98\d{8}$/;
+        validphone = pattern.test(ph);
+
+        if (validphone) {
+          pherr.style.display = "none";
+        } else {
+          pherr.style.display = "inline";
+          pherr.innerHTML = phoneerr_msg;
+        }
+      }
+      function passwordValidate() {
+        pw = document.getElementById("pwd").value;
+
+        if (pw.length < 8) {
+          pwerr.style.display = "inline";
+          pwerr.innerHTML = pwderr_msg;
+        } else {
+          pwerr.style.display = "none";
+        }
+      }
+      function repasswordValidate() {
+        pw = document.getElementById("pwd").value;
+        rpw = document.getElementById("repwd").value;
+        if (pw === rpw && pw != "") {
+          rpwerr.style.display = "none";
+        } else {
+          rpwerr.style.display = "inline";
+          rpwerr.innerHTML = repwderr_msg;
+        }
+      }
+
+      function validate() {
+        firstnameValidate();
+        lastnameValidate();
+        phoneValidate();
+        passwordValidate();
+        repasswordValidate();
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Simple E-Commerce Product</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+      }
+
+      .product-card {
+        width: 350px;
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .image-container {
+        overflow: hidden;
+        border-radius: 10px;
+      }
+
+      .image-container img {
+        width: 100%;
+        transition: transform 0.4s ease;
+        cursor: pointer;
+      }
+
+      .image-container:hover img {
+        transform: scale(1.2);
+      }
+
+      h2 {
+        margin: 10px 0;
+      }
+
+      .price {
+        color: green;
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      button {
+        background: blue;
+        color: white;
+        font-weight: bold;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 8px;
+        font-size: 20px;
+      }
+      #pri {
+        text-align: center;
+        border: none;
+      }
+
+      button:hover {
+        background: rgb(15, 79, 255);
+      }
+
+      #result {
+        margin-top: 15px;
+        font-weight: bold;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="product-card">
+      <div class="image-container">
+        <img
+          src="https://adhikari-aashish.com.np/images/favicon.png"
+          alt="Product"
+        />
+      </div>
+
+      <h2>Logo</h2>
+      Price: <input type="text" id="pri" value="2000" disabled /><br />
+      <br />
+
+      <button onclick="buyProduct()">Buy Now</button>
+
+      <div id="result"></div>
+    </div>
+
+    <script>
+      function buyProduct() {
+        let price = parseInt(document.getElementById("pri").value);
+        let vat = price * 0.13; // 13% VAT
+        let total = price + vat;
+
+        document.getElementById("result").innerHTML =
+          "Price: Rs. " +
+          price.toFixed(2) +
+          "<br>VAT (13%): Rs. " +
+          vat.toFixed(2) +
+          "<br>Total Amount: Rs. " +
+          total.toFixed(2);
+      }
+    </script>
+  </body>
+</html>

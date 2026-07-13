@@ -1,0 +1,14 @@
+1. create an array containing five students name and display all the names.
+2. write js program to enter n numbers and display the sum of those numbers.
+3. create an array of fruits. add on fruit using push() and remove one using pop() and display the updated array
+4. search an element : create an array and check whether the given value exists or not.
+5. create a button when clicked display "welcome to bca 4th semester" in a paragraph.
+6. create a button that changes the webpage background color when clicked. 
+7. create a textbox when we type something display that text when user clicked on outside of textbox. (onblur())
+8. create a webpage that contain :
+    i. student array
+    ii. a button to display all students name
+    iii. a button to add a new student name
+    iv. an image that enlarges when the mouse moves over it and return normal when mouse leaves. 
+9. develop a simple calculator using js.
+10. Write html and js to design simple interface of product listing of an ecommerce and while hovering the mouse on product image it should be zoom in and by clicking on buy now button display total amount by adding 13% vat. 

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="text" id="txtarea" onblur="showText()" />
+    <p id="txt"></p>
+    <script>
+      // 7. create a textbox when we type something display that text when user clicked on outside of textbox. (onblur())
+      function showText() {
+        let para = document.getElementById("txt");
+        let txt = document.getElementById("txtarea").value;
+        para.innerText = txt;
+      }
+    </script>
+  </body>
+</html>

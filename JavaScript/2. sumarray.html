@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 2. write js program to enter n numbers and display the sum of those numbers.
+      let n = parseInt(prompt("Enter how many numbers do you want to enter: "));
+      let numbers = [];
+      let sum = 0;
+      for (let i = 0; i < n; i++) {
+        let num = parseInt(prompt("Enter your number: "));
+        sum += num;
+      }
+      document.write("Sum of numbers = " + sum);
+    </script>
+  </body>
+</html>

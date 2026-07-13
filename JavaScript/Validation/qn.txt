@@ -1,0 +1,4 @@
+1. Write js to get phone number of user and validate that number with following validation terms:--> 
+    i. Phone number is required.
+    ii. Phone number should have 10 digits.
+    iii. It must start from 98.
